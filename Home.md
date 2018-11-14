@@ -1,1 +1,1 @@
-Welcome to the 10010.com wiki!
+Welcome to the pyf.10010.com wiki!
